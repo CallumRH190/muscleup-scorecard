@@ -125,7 +125,7 @@ export default async function handler(req, res){
         method: "POST",
         headers: rHeaders,
         body: JSON.stringify({
-          event: "scorecard.signup",
+          event: "cheatsheet.signup",
           email,
           payload: { main_block: "cheatsheet", src: cleanSrc || "" }
         })
@@ -141,6 +141,7 @@ export default async function handler(req, res){
         headers: rHeaders,
         body: JSON.stringify({
           from: FROM_EMAIL,
+          reply_to: "info@callumhardingham.com",
           to: email,
           subject: "Your 7 muscle up standards, on one page",
           html: buildHtml(baseUrl),
