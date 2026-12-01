@@ -220,6 +220,7 @@ export default async function handler(req, res){
         headers: rHeaders,
         body: JSON.stringify({
           from: FROM_EMAIL,
+          reply_to: "info@callumhardingham.com",
           to: email,
           subject: result.subject,
           html: buildHtml(result, scorecardUrl)
