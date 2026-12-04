@@ -23,7 +23,7 @@ const RESULTS = {
       "You are before the muscle up pathway. That is not a failure. It just means muscle up drills would waste your time right now.",
       "Your fastest route to a muscle up is boring and simple. Build the base.",
       "The standard to hit: 10 clean strict pull ups on rings, 5 clean dips on rings, no wrist, elbow or shoulder pain.",
-      "When you hit the standard, retake the scorecard and the 7 requirements will be waiting."
+      "When you hit the standard, retake the assessment and the 7 requirements will be waiting."
     ]
   },
   "r1": {
@@ -40,9 +40,9 @@ const RESULTS = {
     label: "False Grip Hang Tolerance",
     subject: "Your main block: false grip hang tolerance",
     lines: [
-      "Your main block is false grip hang tolerance. Your wrists cannot yet carry your full bodyweight in false grip, and everything else in the muscle up sits on top of that grip.",
+      "Your main block is false grip hang tolerance. Everything else in the muscle up sits on top of that grip, so the standard to reach before moving on is a 10 second hang.",
       "Remember the standard. This is a dead hang. Arms straight, feet completely off the floor. If your feet touch the floor, the time does not count.",
-      "Your focus: false grip hangs. Minimum 5 seconds, good 10, ideal 15.",
+      "Your focus: false grip hangs. Minimum 5 seconds, good 10 to 12, ideal 20 or more.",
       "Move on when you can hold a full hang without the wrist slipping underneath the ring."
     ]
   },
@@ -90,7 +90,7 @@ const RESULTS = {
     label: "Controlled Reverse Rep",
     subject: "Your main block: the controlled reverse rep",
     lines: [
-      "Your main block is the controlled reverse rep. You are closer than almost everyone who takes this scorecard. This is the last requirement before the real thing.",
+      "Your main block is the controlled reverse rep. You are closer than almost everyone who takes this assessment. This is the last requirement before the real thing.",
       "Start at the top. Lower through the dip, through the transition, and catch high with the rings close to your chest. If you drop through the middle or catch low, the eccentric control is not there yet.",
       "Your focus: controlled reverse muscle ups. Minimum 1 clean rep, good 2, ideal 3.",
       "Move on when you can lower slowly and catch the rings high without collapsing."
@@ -123,7 +123,7 @@ function buildHtml(result, scorecardUrl){
             <p style="margin:0 0 12px;color:#c9c2b0;font-size:14px;line-height:1.6;">Every standard on one printable page. Tick where you are today, train the first gap, retest in two weeks.</p>
             <a href="${scorecardUrl}/7-requirements-cheat-sheet.pdf" style="display:inline-block;background:#c89b6d;color:#171511;text-decoration:none;font-weight:bold;padding:11px 22px;border-radius:8px;text-transform:uppercase;letter-spacing:1px;font-size:13px;">Download the cheat sheet</a>
           </div>
-          <a href="${scorecardUrl}" style="display:inline-block;margin-top:12px;background:transparent;border:1px solid #a87c4f;color:#c89b6d;text-decoration:none;font-weight:bold;padding:12px 25px;border-radius:8px;text-transform:uppercase;letter-spacing:1px;font-size:14px;">Retake the scorecard</a>
+          <a href="${scorecardUrl}" style="display:inline-block;margin-top:12px;background:transparent;border:1px solid #a87c4f;color:#c89b6d;text-decoration:none;font-weight:bold;padding:12px 25px;border-radius:8px;text-transform:uppercase;letter-spacing:1px;font-size:14px;">Retake the assessment</a>
           <p style="color:#8d8571;font-size:12px;margin:32px 0 0;">Callum on Rings. Clean reps. Earned standards.</p>
         </td></tr>
       </table>

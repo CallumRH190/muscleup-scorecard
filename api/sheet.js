@@ -20,7 +20,7 @@ function buildText(baseUrl){
     "",
     "How to use it: work down the list in order. The first requirement where you cannot tick Minimum is your main block. Train that one first.",
     "",
-    "Not sure which level you are on? Take the free 3 minute diagnostic: " + baseUrl + "/?src=sheet-email",
+    "Not sure which level you are on? Take the Free Muscle-Up Assessment: " + baseUrl + "/?src=sheet-email",
     "",
     "Reply to this email with the word got it and I will know it landed.",
     "",
@@ -43,8 +43,8 @@ function buildHtml(baseUrl){
           <a href="${pdfUrl}" style="display:inline-block;margin-top:8px;background:#c89b6d;color:#171511;text-decoration:none;font-weight:bold;padding:14px 28px;border-radius:8px;text-transform:uppercase;letter-spacing:1px;font-size:14px;">Download the cheat sheet</a>
           <div style="margin-top:28px;padding:18px 20px;background:#1f1c17;border:1px solid #353026;border-radius:10px;">
             <p style="margin:0 0 10px;color:#f1ede2;font-size:15px;font-weight:bold;">Not sure which level you are on?</p>
-            <p style="margin:0 0 12px;color:#c9c2b0;font-size:14px;line-height:1.6;">Take the free 3 minute diagnostic. It scores you on all 7 requirements and shows you exactly which one is blocking your muscle up.</p>
-            <a href="${scorecardUrl}" style="color:#c89b6d;font-weight:bold;text-decoration:none;font-size:14px;">Take the scorecard &rarr;</a>
+            <p style="margin:0 0 12px;color:#c9c2b0;font-size:14px;line-height:1.6;">Take the Free Muscle-Up Assessment. It scores you on all 7 requirements and shows you exactly which one is blocking your muscle up.</p>
+            <a href="${scorecardUrl}" style="color:#c89b6d;font-weight:bold;text-decoration:none;font-size:14px;">Take the assessment &rarr;</a>
           </div>
           <p style="margin:24px 0 0;color:#c9c2b0;font-size:14px;line-height:1.6;">One favour: hit reply and say <b style="color:#f1ede2;">got it</b>. It tells your inbox these emails belong there, and it tells me the sheet landed.</p>
           <p style="color:#8d8571;font-size:12px;margin:28px 0 0;">Callum on Rings</p>
